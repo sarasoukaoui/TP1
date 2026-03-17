@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emploi dy temps</title>
+</head>
+<body>
+<h2 align="center" >Emploi du temps</h2>
+<table border="1" style="width: 100%;">
+    <tr style="background-color: rgb(168, 167, 167);">
+        <th></th>
+        <th>9h A 10h30</th>
+        <th>10h30 A 12h</th>
+        <th>12h15 A 13h45</th>
+        <th>13h45 A 15h15</th>
+        <th>15h30 A 17h</th>
+        <th>17h A 18h30</th>
+    </tr>
+
+    <tr>
+        <td style="background-color: rgb(168, 167, 167);">LUNDI</td>
+        <td>Programmation Python 2</td>
+        <td>Algorithmes et Programmation C 2</td>
+        <td></td>
+        <td>Algorithmes et Programmation C 2 <p style="color: red;"> TD/TP Grp1</p></td>
+        <td>Programmation Python 2 <p style="color: red;">TD/TP Grp3</p></td>
+        <td>Programmation Python 2 <p style="color: red;">TD/TP Grp2</p></td>
+    </tr>
+
+    <tr>
+        <td style="background-color: rgb(168, 167, 167);">MARDI</td>
+        <td>Programmation Python 2 <p style="color: red;">TD/TP Grp1</p></td>
+        <td></td>
+        <td>Digital skills & Intelligence Artificielle</td>
+        <td>Digital skills & Intelligence ArtificielleTD/TP</td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td style="background-color: rgb(168, 167, 167);">MERCREDI</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td>Algorithmes et Programmation C 2 <p style="color: red;">TD/TP Grp2</p></td>
+        <td>Algebre 2 TD</td>
+        <td>Analyse 2 TD</td>
+    </tr>
+
+    <tr style="height: 80px;">
+        <td style="background-color: rgb(168, 167, 167);">JEUDI</td>
+        <td>Traitement du signal</td>
+        <td>Traitement du signal TD</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr style="height: 80px;">
+        <td style="background-color: rgb(168, 167, 167);">VENDREDI</td>
+        <td>Algebre 2 </td>
+        <td>Analyse 2  </td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td style="background-color: rgb(168, 167, 167);">SAMEDI</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td>Programmation Web 1 <p style="color: red;">TD/TP Grp2 </p></td>
+        <td>Programmation Web 1</td>
+        <td>Programmation Web 1 <p style="color: red;">TD/TP Grp1</p> </td>
+    </tr>
+    
+</table>
+</body>
+</html>
